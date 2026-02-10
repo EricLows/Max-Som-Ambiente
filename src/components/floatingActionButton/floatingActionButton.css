@@ -1,0 +1,22 @@
+
+.floatingActionButton {
+    background-color: #25D366;
+    width: 70px;
+    height: 70px;
+    border-radius: 60px;
+    border: white 4px solid;
+    color: white;
+    font-size: 40px;
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    text-align: center;
+    padding: 4px 0px 0px 4px;
+    z-index: 2;
+}
+
+.floatingActionButton:hover {
+    cursor: pointer;
+    transform: scale(1.15);
+    transition: all 0.2s ease-in-out;
+}

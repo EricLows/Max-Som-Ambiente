@@ -1,0 +1,49 @@
+.contacts {
+    padding-top: 2vw;
+    padding-bottom: 2vw;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    background-color: rgba(60, 60, 60);
+}
+
+.contactsInfo {
+    display: block;
+}
+
+.contactsInfoItem {
+    display: flex;
+    justify-content: center;
+}
+
+.contactsInfoItem h4{
+    padding-right: 4px;
+}
+
+.contactsPhoneIcon {
+    padding-top: 4px;
+    padding-right: 4px;
+}
+
+.contactsMailIcon {
+    padding-top: 4px;
+    padding-right: 4px;
+}
+
+.contactsInstagramItem {
+    padding-top: 4px;
+    padding-right: 4px;
+}
+
+.soundBeats {
+    position: absolute;
+    padding-top: 60px;
+}
+
+@media (max-width: 768px) {
+    .contacts {
+        padding: 16px;
+        font-size: 12px;
+    }
+}

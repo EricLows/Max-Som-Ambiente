@@ -1,0 +1,14 @@
+@font-face {
+    font-family: 'Now';
+    src: url('assets/fonts/Now-Medium.otf') format("opentype");
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Now';
+}
+body {
+  background: rgb(4, 0, 8);
+}

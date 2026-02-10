@@ -1,0 +1,91 @@
+.hero {
+    width: 100%;
+    height: 60vh;
+    background: url('../../assets/images/background.png');
+    background-size: cover;
+    background-position: center;
+    color: #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding-left: 5em;
+}
+
+.heroLogoSpace {
+    width: 50%;
+}
+
+.heroTextSpace {
+    width: 45%;
+}
+
+.heroText {
+    text-align: center;
+    max-width: 800px;
+    font-family: 'Now';
+    font-size: 32px;
+    margin: 0 8dvw 0 2dvw;
+}
+
+.heroLogo {
+    width: 80%;
+    padding: 0 4dvw;
+}
+
+.heroIcons {
+    display: flex;
+    position: absolute;
+    right: 1dvw;
+    top: 1dvw;
+}
+
+.heroIcon {
+    font-size: 50px;
+}
+
+.heroIcon:hover {
+    transform: scale(1.15);
+}
+
+.contactsEmailIcon {
+    font-size: 50px;
+    margin: 0 0 0 3px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+        display: block;
+        height: 55vh;
+        padding: 0;
+    }
+
+    .heroLogo {
+        padding: 14vh 10vw 0 10vw;
+        width: 100%;
+    }
+
+    .heroLogoSpace {
+        width: 100%;
+    }
+
+    .heroIcon{
+        font-size: 40px;
+        color: #111;
+    }
+
+    .heroTextSpace {
+        margin-top: 8vh;
+        width: 100%;
+    }
+
+    .heroText {
+        margin: 0 4vw;
+        font-size: 16px;
+        text-align: center;
+        color: #111;
+    }
+
+    .contactsEmailIcon{
+        font-size: 40px;
+    }
+}
