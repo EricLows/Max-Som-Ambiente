@@ -8,38 +8,39 @@ import carousel5 from "../../assets/images/carousel/carousel5.png";
 import carousel6 from "../../assets/images/carousel/carousel6.png";
 
 function getCard(title: string, img: string) {
-    return <div className="card">
-        <img className="cardImage" src={img} alt={title} />
-        <p>{title}</p>
+  return (
+    <div className="card">
+      <img className="cardImage" src={img} alt={title} />
+      <p className="font-[2.5vw] m-[4px] text-[#333] md:m-[8px] md:text-[26px]">{title}</p>
     </div>
+  );
 }
 
 function getGroup(ariaHidden: boolean = false) {
-    return (
-        <div className="group" aria-hidden={ariaHidden}>
-            {getCard('Supermercados', carousel1)}
-            {getCard('Academias', carousel2)}
-            {getCard('Igrejas', carousel3)}
-            {getCard('Escritórios', carousel4)}
-            {getCard('Lojas', carousel5)}
-            {getCard('Concessionárias', carousel6)}
-        </div>
-    );
+  return (
+    <div className="flex items-center justify-start carousel-animated" aria-hidden={ariaHidden}>
+      {getCard("Supermercados", carousel1)}
+      {getCard("Academias", carousel2)}
+      {getCard("Igrejas", carousel3)}
+      {getCard("Escritórios", carousel4)}
+      {getCard("Lojas", carousel5)}
+      {getCard("Concessionárias", carousel6)}
+    </div>
+  );
 }
 
 const carousel = () => {
-
-    return (
-        <div className="carrouselMain">
-            <div className="carouselTitle">
-                <p>ONDE ATUAMOS</p>
-            </div>
-            <div className="carousel">
-                {getGroup(false)}
-                {getGroup(true)}
-            </div>
-        </div>
-    );
+  return (
+    <div>
+      <p className="text-center mt-6 text-xl text-black md:text-[32px] md:mt-12 md:mb-8">
+        ONDE ATUAMOS
+      </p>
+      <div className="w-full overflow-x-auto mb-2 flex no-scrollbar">
+        {getGroup(false)}
+        {getGroup(true)}
+      </div>
+    </div>
+  );
 };
 
 export default carousel;

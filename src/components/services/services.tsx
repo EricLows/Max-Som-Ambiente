@@ -1,16 +1,8 @@
 import Modal from "react-bootstrap/Modal";
 import "bootstrap/dist/css/bootstrap.min.css";
-
 import "./services.css";
 
-import service1 from "../../assets/images/SOBRE.png";
-import service2 from "../../assets/images/SERVICOS.png";
-import service3 from "../../assets/images/GALERIA.png";
-
-import sobre from "../../assets/images/curitiba.jpg";
-
 import Gallery from "../gallery/gallery";
-
 import { useEffect, useState } from "react";
 
 import {
@@ -47,6 +39,12 @@ import {
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faWhatsapp } from "@fortawesome/free-brands-svg-icons";
 
+
+const service1 = require("../../assets/images/SOBRE.png");
+const service2 = require("../../assets/images/SERVICOS.png");
+const service3 = require("../../assets/images/GALERIA.png");
+const aboutVideo = require("../../assets/videos/about.mp4");
+
 const Services = () => {
   const [showAbout, setShowAbout] = useState(false);
   const [showServices, setShowServices] = useState(false);
@@ -64,35 +62,30 @@ const Services = () => {
   }, []);
 
   return (
-    <div className="servicesColumn">
-      <div className="servicesTitle">
+    <div className="text-center bg-[#ff6600] pt-8 pb-2">
+      <div className="d-flex align-items-center justify-content-center pt-2 px-26 text-white text-[1.3em] md:text-[32px]">
         <p>CONHEÇA A EMPRESA</p>
       </div>
 
-      <div className="services">
+      <div className="my-2 mx-auto w-[90%] md:my-8 md:flex md:gap-8 md:align-items-center md:justify-between md:flex-wrap">
         <div className="service" id="services">
           <img src={service2} alt="" />
-          <div className="serviceText">
-            <div className="serviceDescription">SERVIÇOS</div>
-          </div>
+          <h6>SERVIÇOS</h6>
         </div>
 
         <div className="service" id="galery">
           <img src={service3} alt="" />
-          <div className="serviceText">
-            <div className="serviceDescription">GALERIA</div>
-          </div>
+          <h6>GALERIA</h6>
         </div>
 
         <div className="service" id="about">
           <img src={service1} alt="" />
-          <div className="serviceText">
-            <div className="serviceDescription">SOBRE</div>
-          </div>
+          <h6>SOBRE</h6>
         </div>
       </div>
 
       <Modal
+        className="aboutModal"
         show={showAbout}
         size="lg"
         centered
@@ -101,13 +94,15 @@ const Services = () => {
         <Modal.Header closeButton>
           <Modal.Title>
             <div className="modal-title">
-              <FontAwesomeIcon className="aboutIcon" icon={faCircleInfo} />
+              <FontAwesomeIcon icon={faCircleInfo} />
               SOBRE A EMPRESA
             </div>
           </Modal.Title>
         </Modal.Header>
         <Modal.Body>
-          <img className="aboutImg" src={sobre} alt="" />
+          <video className="md:w-[30vw] mb-2 rounded-xl mx-auto" autoPlay muted>
+            <source src={aboutVideo} type="video/mp4"/>
+          </video>
           <br />
           EMPRESA LOCALIZADA EM CURITIBA, ATUANDO HÁ MAIS DE 15 ANOS NO MERCADO
           DE SONORIZAÇÃO AMBIENTE NO SUL E SUDESTE DO PAÍS.
@@ -115,15 +110,15 @@ const Services = () => {
       </Modal>
 
       <Modal
+        className="servicesModal"
         show={showServices}
-        size="lg"
         centered
         onHide={() => setShowServices(false)}
       >
         <Modal.Header closeButton>
           <Modal.Title>
             <div className="modal-title">
-              <FontAwesomeIcon className="servIcon" icon={faCircleInfo} />
+              <FontAwesomeIcon icon={faCircleInfo} />
               NOSSOS SERVIÇOS
             </div>
           </Modal.Title>
@@ -352,9 +347,9 @@ const Services = () => {
           <hr />
           <br />
           <h4>PEÇA UM ORÇAMENTO VIA WHATSAPP:</h4> <br />
-          <div className="servicesWhatsapp" onClick={() => window.open("https://api.whatsapp.com/send?phone=41996074017")}>
-          <FontAwesomeIcon className="contactsWhatsappIcon" icon={faWhatsapp} />
-          (41) 99607-4017
+          <div className="text-[#25D366] text-[30px] font-bold hover:cursor-pointer hover:scale-110 duration-300 ease-in-out" onClick={() => window.open("https://api.whatsapp.com/send?phone=41996074017")}>
+            <FontAwesomeIcon className="text-[35px]" icon={faWhatsapp} />
+            (41) 99607-4017
           </div>
           <br />
         </Modal.Body>
@@ -362,14 +357,14 @@ const Services = () => {
 
       <Modal
         show={showGalery}
-        size="lg"
+        size="xl"
         centered
         onHide={() => setShowGalery(false)}
       >
         <Modal.Header closeButton>
           <Modal.Title>
             <div className="modal-title">
-              <FontAwesomeIcon className="galeryIcon" icon={faCircleInfo} />
+              <FontAwesomeIcon icon={faCircleInfo} />
               GALERIA DE FOTOS
             </div>
           </Modal.Title>

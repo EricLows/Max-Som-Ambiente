@@ -5,28 +5,21 @@
     object-fit: cover;
 }
 
-.carousel {
-    width: 100%;
-    margin-bottom: 2em;
-    display: flex;
-    overflow-x: auto;
+.no-scrollbar {
     scrollbar-width: none;
 }
 
-.carousel::-webkit-scrollbar {
+.no-scrollbar::-webkit-scrollbar {
     display: none;
 }
 
-.group {
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
+.carousel-animated {
     animation: spin 15s infinite linear;
 }
 
 .card {
-    width: 8em;
-    height: 8em;
+    width: 8.5em;
+    height: 8.5em;
     background: azure;
     font-size: 2.7em;
     border-radius: .3em;
@@ -35,37 +28,15 @@
     margin: 0 .2em;
 }
 
-.card p{
-    margin: 8px;
-    font-size: 26px;
-    color: #333;
-}
-
 @keyframes spin {
     from { transform: translateX(0%); }
     to { transform: translateX(-100%); }
 }
 
-.carouselTitle {
-    text-align: center;
-    margin: 1em 0;
-    font-size: 2em;
-    color: #000;
-}
-
 @media (max-width: 768px) {
-    .carouselTitle {
-        font-size: 1.3em;
-    }
-
     .card {
         width: 33vw;
         height: 33vw;
         font-size: 12px;
-    }
-
-    .card p{
-        font-size: 2.5vw;
-        margin: 4px;
     }
 }

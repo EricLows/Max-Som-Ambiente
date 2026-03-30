@@ -1,22 +1,28 @@
+.galleryMain {
+    display: flex;
+    flex-direction: row;
+    height: 70vh;
+}
+
 .gallerySelected {
-    width: 35vw;
-    height: 25vw;
+    width: 60vw;
+    height: 70vh;
     border-radius: 12px;
     margin-bottom: 24px;
     object-fit: cover;
 }
 
 .galleryScroll {
-    display: flex;
-    overflow-x: scroll;
-    height: 7vw;
+    display: block;
+    overflow-y: scroll;
+    margin-left: 1vw;
 }
 
 .galleryItem {
     width: 8vw;
     height: 6vw;
     border-radius: 8px;
-    margin: 1vh;
+    margin: 1vh 1vw;
     object-fit: cover;
 }
 
@@ -27,6 +33,7 @@
 
 .gallery {
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: flex-start;
 }
