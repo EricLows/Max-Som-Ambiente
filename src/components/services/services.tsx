@@ -39,7 +39,6 @@ import {
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faWhatsapp } from "@fortawesome/free-brands-svg-icons";
 
-
 const service1 = require("../../assets/images/SOBRE.png");
 const service2 = require("../../assets/images/SERVICOS.png");
 const service3 = require("../../assets/images/GALERIA.png");
@@ -63,11 +62,11 @@ const Services = () => {
 
   return (
     <div className="text-center bg-[#ff6600] pt-8 pb-2">
-      <div className="d-flex align-items-center justify-content-center pt-2 px-26 text-white text-[1.3em] md:text-[32px]">
+      <div className="d-flex align-items-center justify-content-center pt-1 px-26 text-white text-[1.8em] md:pt-2 md:text-[32px]">
         <p>CONHEÇA A EMPRESA</p>
       </div>
 
-      <div className="my-2 mx-auto w-[90%] md:my-8 md:flex md:gap-8 md:align-items-center md:justify-between md:flex-wrap">
+      <div className="my-2 mx-auto w-[100%] md:w-[80%] md:my-8 md:flex md:gap-8 md:align-items-center md:justify-between md:flex-wrap">
         <div className="service" id="services">
           <img src={service2} alt="" />
           <h6>SERVIÇOS</h6>
@@ -101,7 +100,7 @@ const Services = () => {
         </Modal.Header>
         <Modal.Body>
           <video className="md:w-[30vw] mb-2 rounded-xl mx-auto" autoPlay muted>
-            <source src={aboutVideo} type="video/mp4"/>
+            <source src={aboutVideo} type="video/mp4" />
           </video>
           <br />
           EMPRESA LOCALIZADA EM CURITIBA, ATUANDO HÁ MAIS DE 15 ANOS NO MERCADO
@@ -112,6 +111,7 @@ const Services = () => {
       <Modal
         className="servicesModal"
         show={showServices}
+        size="lg"
         centered
         onHide={() => setShowServices(false)}
       >
@@ -347,7 +347,12 @@ const Services = () => {
           <hr />
           <br />
           <h4>PEÇA UM ORÇAMENTO VIA WHATSAPP:</h4> <br />
-          <div className="text-[#25D366] text-[30px] font-bold hover:cursor-pointer hover:scale-110 duration-300 ease-in-out" onClick={() => window.open("https://api.whatsapp.com/send?phone=41996074017")}>
+          <div
+            className="text-[#25D366] text-[30px] font-bold hover:cursor-pointer hover:scale-110 duration-300 ease-in-out"
+            onClick={() =>
+              window.open("https://api.whatsapp.com/send?phone=41996074017")
+            }
+          >
             <FontAwesomeIcon className="text-[35px]" icon={faWhatsapp} />
             (41) 99607-4017
           </div>

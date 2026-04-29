@@ -11,14 +11,19 @@ function getCard(title: string, img: string) {
   return (
     <div className="card">
       <img className="cardImage" src={img} alt={title} />
-      <p className="font-[2.5vw] m-[4px] text-[#333] md:m-[8px] md:text-[26px]">{title}</p>
+      <p className="font-[2.5vw] m-[4px] text-[#333] md:m-[8px] md:text-[26px]">
+        {title}
+      </p>
     </div>
   );
 }
 
 function getGroup(ariaHidden: boolean = false) {
   return (
-    <div className="flex items-center justify-start carousel-animated" aria-hidden={ariaHidden}>
+    <div
+      className="flex items-center justify-start carousel-animated"
+      aria-hidden={ariaHidden}
+    >
       {getCard("Supermercados", carousel1)}
       {getCard("Academias", carousel2)}
       {getCard("Igrejas", carousel3)}
@@ -32,10 +37,10 @@ function getGroup(ariaHidden: boolean = false) {
 const carousel = () => {
   return (
     <div>
-      <p className="text-center mt-6 text-xl text-black md:text-[32px] md:mt-12 md:mb-8">
+      <p className="text-center mt-10 mb-8 text-xl text-black text-[1.8em] md:text-[32px] md:mt-12 md:mb-8">
         ONDE ATUAMOS
       </p>
-      <div className="w-full overflow-x-auto mb-2 flex no-scrollbar">
+      <div className="w-full overflow-x-auto mb-4 flex no-scrollbar">
         {getGroup(false)}
         {getGroup(true)}
       </div>
